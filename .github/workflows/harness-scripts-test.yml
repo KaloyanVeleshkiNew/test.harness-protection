@@ -1,0 +1,12 @@
+# Stub: reports the 'harness-scripts-test' context so harness-protect-checks.sh can be
+# validated end-to-end. The real workflow lives in the harness repo.
+name: harness-scripts-test
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  x:
+    name: harness-scripts-test
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "stub harness-scripts-test reporting"
