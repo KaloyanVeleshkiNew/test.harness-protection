@@ -1,1 +1,2 @@
 # Protection validation stub
+x
